@@ -30,7 +30,7 @@ export function About() {
         </ScrollAnimation>
         <ScrollAnimation animateIn="fadeInLeft" delay={0.3 * 1000}>
           <p>
-          Let’s work together to build innovative solutions that prioritize safety and user experience!</p>
+          Let’s work together to build innovative solutions that people love to use!</p>
         </ScrollAnimation>
         <ScrollAnimation animateIn="fadeInLeft" delay={0.4 * 1000}>
           <h3>Here are my main skills:</h3>
