@@ -66,10 +66,11 @@ def main():
     image = Image.new("RGB", (WIDTH, HEIGHT), BACKGROUND)
     draw = ImageDraw.Draw(image)
 
-    # Square-crop the photo from the centre so any shape of photo works.
+    # Square-crop the photo so any shape works: centred side to side, and
+    # near the top of a tall photo so the head is not cut off.
     photo = Image.open(PHOTO).convert("RGB")
     side = min(photo.size)
-    left, top = (photo.width - side) // 2, (photo.height - side) // 2
+    left, top = (photo.width - side) // 2, (photo.height - side) // 5
     photo = photo.crop((left, top, left + side, top + side)).resize((PHOTO_SIZE, PHOTO_SIZE), Image.LANCZOS)
 
     mask = Image.new("L", (PHOTO_SIZE, PHOTO_SIZE), 0)
