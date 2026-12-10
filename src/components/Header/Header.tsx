@@ -43,8 +43,8 @@ export function Header() {
           id="switch"
           name="mode"
         />
-        <label htmlFor="switch">Toggle</label>
-        <nav className={isActive ? 'active' : ''}>
+        <label htmlFor="switch">{isLight ? 'Switch to dark theme' : 'Switch to light theme'}</label>
+        <nav id="main-nav" className={isActive ? 'active' : ''}>
           <NavHashLink smooth to="#home" onClick={closeMenu}>
             Home
           </NavHashLink>
@@ -61,15 +61,16 @@ export function Header() {
             Resume
           </a>
         </nav>
-        <div
-          aria-expanded={isActive ? 'true' : 'false'}
-          aria-haspopup="true"
+        <button
+          type="button"
+          aria-controls="main-nav"
+          aria-expanded={isActive}
           aria-label={isActive ? 'Close menu' : 'Open menu'}
           className={isActive ? 'menu active' : 'menu'}
           onClick={() => {
             setActive(!isActive)
           }}
-        ></div>
+        ></button>
       </Router>
     </Container>
   )

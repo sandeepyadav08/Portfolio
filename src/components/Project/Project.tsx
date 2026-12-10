@@ -16,6 +16,23 @@ export function Project() {
             <header>
               <svg width="50" xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 24 24" fill="none" stroke="#23ce6b" strokeWidth="1" strokeLinecap="round" strokeLinejoin="round"> <title>Folder</title> <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path> </svg>
               <div className="project-links">
+                <a href="https://apps.apple.com/us/app/coordinatorhr/id6822621442" target="_blank" rel="noreferrer">
+                  <img src={externalLink} alt="View on the App Store" /></a>
+              </div>
+            </header>
+            <div className="body">
+              <h3>CoordinatorHR</h3>
+              <p>A live App Store app for managing employees and attendance. Admins, managers and employees each get their own level of access. Geo-fenced check-ins cut proxy attendance by 90% for 100+ users, and optimized REST APIs handle 500+ daily transactions 40% faster.</p>
+            </div>
+            <footer> <ul className="tech-list"> <li>React Native</li> <li>Node.js</li> <li>MySQL</li> <li>REST API</li> </ul> </footer>
+          </div>
+        </ScrollAnimation>
+
+        <ScrollAnimation animateIn="flipInX">
+          <div className="project">
+            <header>
+              <svg width="50" xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 24 24" fill="none" stroke="#23ce6b" strokeWidth="1" strokeLinecap="round" strokeLinejoin="round"> <title>Folder</title> <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path> </svg>
+              <div className="project-links">
                 <a href="https://github.com/sandeepyadav08/resume-ai-toolkit" target="_blank" rel="noreferrer">
                   <img src={githubIcon} alt="GitHub" /></a>
                 <a href="https://resume-ai-toolkit.vercel.app/" target="_blank" rel="noreferrer">
@@ -27,6 +44,40 @@ export function Project() {
               <p>An AI-powered career assistant. Compare a resume with a job description to get a match score, an ATS readability check, a tailored resume as a PDF, a mock interview with feedback, a 7-day learning plan for missing skills and ready-to-send recruiter messages.</p>
             </div>
             <footer> <ul className="tech-list"> <li>Python</li> <li>Flask</li> <li>Generative AI</li> <li>JavaScript</li> </ul> </footer>
+          </div>
+        </ScrollAnimation>
+
+        <ScrollAnimation animateIn="flipInX">
+          <div className="project">
+            <header>
+              <svg width="50" xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 24 24" fill="none" stroke="#23ce6b" strokeWidth="1" strokeLinecap="round" strokeLinejoin="round">
+                <title>Folder</title>
+                <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path>
+              </svg>
+              <div className="project-links">
+                <a href="https://github.com/sandeepyadav08/IIM-Admission-Portal" target="_blank" rel="noreferrer">
+                  <img src={githubIcon} alt="GitHub" />
+                </a>
+                <a href="https://github.com/user-attachments/assets/a31c7b2a-70da-4354-84ba-bb6ccbcc3091" target="_blank" rel="noreferrer">
+                  <img src={externalLink} alt="Visit site" />
+                </a>
+              </div>
+            </header>
+            <div className="body">
+              <h3>IIM-Admission-Portal</h3>
+              <p>A comprehensive admission management system for <strong>PGP, PhD, EPhD, and EMBA programs</strong>.
+                Features applicant workflows, fee tracking, scheduling, and real-time analytics. 
+        Backend APIs built with Node.js and MySQL for secure and dynamic data handling.
+              </p>
+            </div>
+            <footer>
+              <ul className="tech-list">
+                <li>React Native</li>
+                <li>Node.js</li>
+                <li>MySQL</li>
+                <li>REST APIs</li>
+              </ul>
+            </footer>
           </div>
         </ScrollAnimation>
 
@@ -49,32 +100,6 @@ export function Project() {
           </div>
         </ScrollAnimation>
 
-        <ScrollAnimation animateIn="flipInX">
-          <div className="project">
-            <header>
-              <svg width="50" xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 24 24" fill="none" stroke="#23ce6b " strokeWidth="1" strokeLinecap="round" strokeLinejoin="round"><title>Folder</title> <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path> </svg>
-              <div className="project-links">
-                <a href="https://github.com/sandeepyadav08/Portfolio" target="_blank" rel="noreferrer">
-                  <img src={githubIcon} alt="GitHub" /> </a>
-                <a href="https://sandeepyadav.vercel.app/" target="_blank" rel="noreferrer">
-                  <img src={externalLink} alt="Visit site" /></a>
-              </div>
-            </header>
-            <div className="body">
-              <h3>Portfolio</h3>
-              <p>
-              My portfolio showcases a diverse range of projects that highlight my skills and creativity. Each work reflects my passion for innovation, attention to detail, and commitment to delivering high-quality results. Explore my journey!
-              </p>
-            </div>
-            <footer>
-              <ul className="tech-list">
-                <li>React</li>
-                <li>Typescript</li>
-                <li>Styled Components</li>
-              </ul>
-            </footer>
-          </div>
-        </ScrollAnimation>
 
         <ScrollAnimation animateIn="flipInX">
           <div className="project">
@@ -135,39 +160,6 @@ export function Project() {
                 <li>HTML5</li>
                 <li>CSS3</li>
                 <li>Geolocation API</li>
-              </ul>
-            </footer>
-          </div>
-        </ScrollAnimation>
-          <ScrollAnimation animateIn="flipInX">
-          <div className="project">
-            <header>
-              <svg width="50" xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 24 24" fill="none" stroke="#23ce6b" strokeWidth="1" strokeLinecap="round" strokeLinejoin="round">
-                <title>Folder</title>
-                <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path>
-              </svg>
-              <div className="project-links">
-                <a href="https://github.com/sandeepyadav08/IIM-Admission-Portal" target="_blank" rel="noreferrer">
-                  <img src={githubIcon} alt="GitHub" />
-                </a>
-                <a href="https://github.com/user-attachments/assets/a31c7b2a-70da-4354-84ba-bb6ccbcc3091" target="_blank" rel="noreferrer">
-                  <img src={externalLink} alt="Visit site" />
-                </a>
-              </div>
-            </header>
-            <div className="body">
-              <h3>IIM-Admission-Portal</h3>
-              <p>A comprehensive admission management system for <strong>PGP, PhD, EPhD, and EMBA programs</strong>.
-                Features applicant workflows, fee tracking, scheduling, and real-time analytics. 
-        Backend APIs built with Node.js and MySQL for secure and dynamic data handling.
-              </p>
-            </div>
-            <footer>
-              <ul className="tech-list">
-                <li>React Native</li>
-                <li>Node.js</li>
-                <li>MySQL</li>
-                <li>REST APIs</li>
               </ul>
             </footer>
           </div>

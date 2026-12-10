@@ -9,8 +9,8 @@ export function Footer() {
   return (
     <Container className="footer">
       <a href="https://sandeepyadav.vercel.app/" className="logo">
-        <span>www.sandeep</span>
-        <span>yadav.in</span>
+        <span>sandeepyadav</span>
+        <span>.vercel.app</span>
       </a>
       <div>
         <p>

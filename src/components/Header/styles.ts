@@ -52,6 +52,14 @@ export const Container = styled.header`
     position: relative;
     cursor: pointer;
     display: none;
+    border: none;
+    padding: 0;
+    appearance: none;
+
+    &:focus-visible{
+      outline: 2px solid var(--green);
+      outline-offset: 1rem;
+    }
 
     &:before{
       bottom: 0.5rem;
@@ -89,11 +97,22 @@ export const Container = styled.header`
   }
 
 
+  /* Hidden from view but still reachable with the keyboard */
   input[type=checkbox] {
-    height: 0;
-    width: 0;
-    visibility: hidden;
-    outline: none;
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+    border: 0;
+  }
+
+  input[type=checkbox]:focus-visible + label {
+    outline: 2px solid #FFF;
+    outline-offset: 3px;
   }
 
   label {
