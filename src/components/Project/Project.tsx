@@ -16,6 +16,25 @@ export function Project() {
             <header>
               <svg width="50" xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 24 24" fill="none" stroke="#23ce6b" strokeWidth="1" strokeLinecap="round" strokeLinejoin="round"> <title>Folder</title> <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path> </svg>
               <div className="project-links">
+                <a href="https://github.com/sandeepyadav08/resume-ai-toolkit" target="_blank" rel="noreferrer">
+                  <img src={githubIcon} alt="GitHub" /></a>
+                <a href="https://resume-ai-toolkit.vercel.app/" target="_blank" rel="noreferrer">
+                  <img src={externalLink} alt="Visit site" /></a>
+              </div>
+            </header>
+            <div className="body">
+              <h3>Resume Matcher</h3>
+              <p>An AI-powered career assistant. Compare a resume with a job description to get a match score, an ATS readability check, a tailored resume as a PDF, a mock interview with feedback, a 7-day learning plan for missing skills and ready-to-send recruiter messages.</p>
+            </div>
+            <footer> <ul className="tech-list"> <li>Python</li> <li>Flask</li> <li>Generative AI</li> <li>JavaScript</li> </ul> </footer>
+          </div>
+        </ScrollAnimation>
+
+        <ScrollAnimation animateIn="flipInX">
+          <div className="project">
+            <header>
+              <svg width="50" xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 24 24" fill="none" stroke="#23ce6b" strokeWidth="1" strokeLinecap="round" strokeLinejoin="round"> <title>Folder</title> <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path> </svg>
+              <div className="project-links">
                 <a href="https://github.com/sandeepyadav08/To-Do-List" target="_blank" rel="noreferrer">
                   <img src={githubIcon} alt="GitHub" /></a>
                 <a href="https://sandeepyadav08.github.io/To-Do-List/" target="_blank" rel="noreferrer">
