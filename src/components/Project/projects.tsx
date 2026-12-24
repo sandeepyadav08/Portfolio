@@ -27,6 +27,8 @@ export const projects: ProjectData[] = [
     description:
       "A scratch card rewards platform for KDM Dental Equipment. One app serves three separate portals for admins, staff and doctors, each with its own sign-in and access. Built end to end with one other developer, from the Next.js frontend to the Laravel API, and tested on both desktop and mobile.",
     tech: ["Next.js", "React", "TypeScript", "Laravel"],
+    link: "https://doctorkdm.dhavalhost.com/login",
+    linkLabel: "Visit the doctor portal",
   },
   {
     title: "Resume Matcher",
