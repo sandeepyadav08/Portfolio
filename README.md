@@ -9,6 +9,10 @@ This is my portfolio website to introduce myself, here I put my skills, projects
 - yarn install
 - yarn run start
 
+## Links:
+- Live site: https://sandeepyadav.vercel.app/
+- Admin panel (owner only): https://sandeepyadav.vercel.app/admin
+
 ## Contact:
 Feel free to reach out to me for any inquiries or collaborations:
 - Email: yadavsandeepjk@gmail.com
