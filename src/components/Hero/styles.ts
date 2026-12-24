@@ -20,6 +20,10 @@ export const Container = styled.section`
     }
 
     
+    .intro{
+      margin-bottom: 3rem;
+    }
+
     p.small-resume {
       margin-bottom: 5rem;
     }
@@ -42,7 +46,19 @@ export const Container = styled.section`
   .button{
     display: inline-block;
     margin-top:0;
-    padding: 1.4rem 6rem;
+    padding: 1.4rem 4rem;
+    border: 2px solid var(--green);
+  }
+
+  .button.secondary{
+    background-color: transparent;
+    color: inherit;
+  }
+
+  .hero-buttons{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.6rem;
   }
 
   .hero-image{

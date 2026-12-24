@@ -16,8 +16,20 @@ export const Container = styled.div`
     align-items: center;
     gap: 1rem;
     width: 100%;
-    input, textarea{
+    .field{
       width: 60rem;
+      max-width: 100%;
+      text-align: left;
+    }
+
+    label{
+      display: block;
+      margin: 0 0 0.6rem 2rem;
+      font-weight: 500;
+    }
+
+    input, textarea{
+      width: 100%;
       padding: 1rem 2rem;
       border-radius: 1.6rem;
       outline: none;
@@ -45,12 +57,8 @@ export const Container = styled.div`
   }
 
   @media (max-width: 740px){
-    form{
+    form .field{
       width: 100%;
-      
-      input,textarea{
-        width: 100%;
-      }
     }
   }
 `

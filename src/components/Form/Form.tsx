@@ -63,44 +63,53 @@ export function Form() {
     <Container>
       <h2>Get in touch using the form</h2>
       <form onSubmit={handleSubmit}>
-        <input
-          placeholder="Enter your full name"
-          id="name"
-          type="text"
-          name="name"
-          value={name}
-          onChange={(e) => {
-            setName(e.target.value);
-          }}
-          required
-        />
-        <input
-          placeholder="Enter your email address"
-          id="email"
-          type="email"
-          name="email"
-          value={email}
-          onChange={(e) => {
-            setEmail(e.target.value);
-            verifyEmail(e.target.value);
-          }}
-          required
-        />
-        <textarea
-          required
-          placeholder="Send a message to get started."
-          id="message"
-          name="message"
-          value={message}
-          onChange={(e) => {
-            setMessage(e.target.value);
-          }}
-        />
+        <div className="field">
+          <label htmlFor="name">Full name</label>
+          <input
+            placeholder="Enter your full name"
+            id="name"
+            type="text"
+            name="name"
+            value={name}
+            onChange={(e) => {
+              setName(e.target.value);
+            }}
+            required
+          />
+        </div>
+        <div className="field">
+          <label htmlFor="email">Email address</label>
+          <input
+            placeholder="Enter your email address"
+            id="email"
+            type="email"
+            name="email"
+            value={email}
+            onChange={(e) => {
+              setEmail(e.target.value);
+              verifyEmail(e.target.value);
+            }}
+            required
+          />
+        </div>
+        <div className="field">
+          <label htmlFor="message">Message</label>
+          <textarea
+            required
+            placeholder="Send a message to get started."
+            id="message"
+            name="message"
+            value={message}
+            onChange={(e) => {
+              setMessage(e.target.value);
+            }}
+          />
+        </div>
         <button
           type="submit"
           disabled={isSubmitting || !validEmail || !message || !name}
         >
-          Submit
+          {isSubmitting ? 'Sending...' : 'Submit'}
         </button>
       </form>
       <ToastContainer />

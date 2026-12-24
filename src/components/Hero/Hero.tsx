@@ -19,11 +19,15 @@ export function Hero() {
           <h1>Sandeep Yadav</h1>
         </ScrollAnimation>
         <ScrollAnimation animateIn="fadeInUp" delay={0.4 * 1000}>
-          <h3>Full Stack Developer</h3>
+          <h3>Full Stack & Mobile App Developer</h3>
+          <p className="intro">I build web and mobile apps with React, React Native and Node.js.</p>
         </ScrollAnimation>
         <ScrollAnimation animateIn="fadeInUp" delay={0.8 * 1000}>
           <BrowserRouter>
-            <NavHashLink smooth to="#contact" className="button">Contact</NavHashLink>
+            <div className="hero-buttons">
+              <NavHashLink smooth to="#project" className="button">View Projects</NavHashLink>
+              <NavHashLink smooth to="#contact" className="button secondary">Contact</NavHashLink>
+            </div>
           </BrowserRouter>
         </ScrollAnimation>
         <ScrollAnimation animateIn="fadeInUp" delay={1 * 1000}>
