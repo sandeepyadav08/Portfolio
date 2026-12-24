@@ -152,6 +152,12 @@ singletons:
         format: YYYY-MM-DD
         required: false
         hint: Last day of snow. After it the snow stops by itself. Leave empty for no end date.
+      - name: santa
+        label: Santa and reindeer
+        widget: boolean
+        required: false
+        default: false
+        hint: Santa flies across the screen once each time the page is opened. Shown only while it snows.
       - name: floatingIcons
         label: Floating skill icons
         widget: boolean

@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import content from "../../content/settings.json";
 
 // Optional: the admin may leave a setting out of the file when it is off
-const settings: { snow?: boolean; snowUntil?: string; floatingIcons?: boolean } = content;
+const settings: { snow?: boolean; snowUntil?: string; santa?: boolean; floatingIcons?: boolean } = content;
 
 // The last day (YYYY-MM-DD) still has snow. No date means no end.
 function isSnowSeason() {
@@ -55,6 +55,7 @@ export function useEffects() {
     hasSnow,
     snowOn: hasSnow && snowOn,
     toggleSnow,
+    santa: Boolean(settings.santa) && hasSnow && snowOn,
     floatingIcons: Boolean(settings.floatingIcons) && !snowSeason && allowed,
   };
 }

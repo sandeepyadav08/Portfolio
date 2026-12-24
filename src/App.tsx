@@ -3,6 +3,7 @@ import React from 'react'
 import { Footer } from './components/Footer/Footer'
 import { Header } from './components/Header/Header'
 import { Main } from './components/Main/Main'
+import { Santa } from './components/Snow/Santa'
 import { Snow } from './components/Snow/Snow'
 import { SnowTools } from './components/Snow/SnowTools'
 import { useEffects } from './components/Snow/useEffects'
@@ -21,6 +22,7 @@ function App() {
       <Analytics />
       <Footer></Footer>
       {effects.snowOn && <Snow></Snow>}
+      {effects.santa && <Santa></Santa>}
     </>
   )
 }
