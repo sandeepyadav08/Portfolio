@@ -121,4 +121,12 @@ export const GlobalStyle = createGlobalStyle`
     font-size: 3rem;
     color: #FFFF;
   }
+
+  /* The chat widget's greeting covers buttons and links on small screens, so only
+     its round button shows there. The widget sets display inline, hence !important. */
+  @media (max-width: 960px){
+    #chatbase-message-bubbles{
+      display: none !important;
+    }
+  }
 `
