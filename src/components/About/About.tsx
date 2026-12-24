@@ -10,6 +10,9 @@ import reactNativeIcon from "../../assets/react-native-icon.svg";
 import mysqlIcon from "../../assets/mysql-icon.svg";
 import gitIcon from "../../assets/git-icon.svg";
 import githubIcon from "../../assets/github.svg";
+import nextjsIcon from "../../assets/nextjs-icon.svg";
+import laravelIcon from "../../assets/laravel-icon.svg";
+import flaskIcon from "../../assets/flask-icon.svg";
 import ScrollAnimation from "react-animate-on-scroll";
 
 export function About() {
@@ -94,6 +97,24 @@ export function About() {
             <ScrollAnimation animateIn="fadeInUp" delay={0.28 * 1000}>
               <img src={postman} alt="" />
               <span>Postman</span>
+            </ScrollAnimation>
+          </div>
+          <div className="hability">
+            <ScrollAnimation animateIn="fadeInUp" delay={0.30 * 1000}>
+              <img src={nextjsIcon} alt="" />
+              <span>Next.js</span>
+            </ScrollAnimation>
+          </div>
+          <div className="hability">
+            <ScrollAnimation animateIn="fadeInUp" delay={0.32 * 1000}>
+              <img src={laravelIcon} alt="" />
+              <span>Laravel</span>
+            </ScrollAnimation>
+          </div>
+          <div className="hability">
+            <ScrollAnimation animateIn="fadeInUp" delay={0.34 * 1000}>
+              <img src={flaskIcon} alt="" />
+              <span>Flask</span>
             </ScrollAnimation>
           </div>
         </div>

@@ -165,6 +165,34 @@ export const Container = styled.header`
     transform: translateX(-100%);
   }
 
+  /* Tighter spacing so the full menu fits on small laptops and tablets */
+  @media (min-width: 961px) and (max-width: 1180px){
+    padding-left: 3rem;
+    padding-right: 3rem;
+
+    .logo{
+      font-size: 2.4rem;
+      white-space: nowrap;
+    }
+
+    label{
+      flex-shrink: 0;
+    }
+
+    nav{
+      gap: 0.6rem;
+
+      a{
+        font-size: 1.5rem;
+        white-space: nowrap;
+
+        &.button{
+          padding: 0.6rem 1.6rem;
+        }
+      }
+    }
+  }
+
   @media (max-width: 960px){
     padding: 1.8rem 3rem;
 
