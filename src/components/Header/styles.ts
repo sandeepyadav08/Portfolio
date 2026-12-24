@@ -193,6 +193,13 @@ export const Container = styled.header`
     }
   }
 
+  @media (max-width: 480px){
+    .logo{
+      font-size: min(2.2rem, 5.8vw);
+      white-space: nowrap;
+    }
+  }
+
   @media (max-width: 960px){
     padding: 1.8rem 3rem;
 
