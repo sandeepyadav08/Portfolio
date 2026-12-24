@@ -1,7 +1,7 @@
 import { Container } from './styles'
 import { BrowserRouter as Router } from 'react-router-dom'
 import { NavHashLink, HashLink } from 'react-router-hash-link'
-import { useEffect, useState } from 'react'
+import { ReactNode, useEffect, useState } from 'react'
 import home from '../../content/home.json'
 
 function getSavedTheme() {
@@ -12,7 +12,7 @@ function getSavedTheme() {
   }
 }
 
-export function Header() {
+export function Header({ tools }: { tools?: ReactNode }) {
   const [isActive, setActive] = useState(false)
   const [isLight, setLight] = useState(getSavedTheme)
 
@@ -36,6 +36,7 @@ export function Header() {
           <span>{"<Sandeep "}</span>
           <span>{" Yadav/>"}</span>
         </HashLink>
+        {tools}
         <input
           onChange={toggleTheme}
           checked={isLight}

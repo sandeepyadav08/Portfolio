@@ -132,6 +132,15 @@ export const Container = styled.header`
     right: 10px;
   }
 
+  .snow-tools{
+    margin-left: auto;
+
+    & + input + label{
+      margin-left: 1.6rem;
+      flex-shrink: 0;
+    }
+  }
+
   @media only screen and (max-width: 800px) {
     label {
     position: relative;
@@ -166,7 +175,7 @@ export const Container = styled.header`
   }
 
   /* Tighter spacing so the full menu fits on small laptops and tablets */
-  @media (min-width: 961px) and (max-width: 1180px){
+  @media (min-width: 961px) and (max-width: 1280px){
     padding-left: 3rem;
     padding-right: 3rem;
 
@@ -180,7 +189,7 @@ export const Container = styled.header`
     }
 
     nav{
-      gap: 0.6rem;
+      gap: 0.2rem;
 
       a{
         font-size: 1.5rem;
@@ -202,6 +211,10 @@ export const Container = styled.header`
 
   @media (max-width: 960px){
     padding: 1.8rem 3rem;
+
+    @media (max-width: 480px){
+      padding: 1.8rem 2rem;
+    }
 
     .menu{
       display: block;

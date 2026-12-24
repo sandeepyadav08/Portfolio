@@ -133,3 +133,28 @@ singletons:
         hint: Upload with the same file name to replace the old resume.
         media_folder: /public
         public_folder: /
+
+  - name: settings
+    label: Site settings
+    icon: settings
+    file: src/content/settings.json
+    fields:
+      - name: snow
+        label: Snow effect
+        widget: boolean
+        required: false
+        default: false
+        hint: Turn on for winter, turn off to remove the snow from the whole site.
+      - name: snowUntil
+        label: Snow until
+        widget: datetime
+        type: date
+        format: YYYY-MM-DD
+        required: false
+        hint: Last day of snow. After it the snow stops by itself. Leave empty for no end date.
+      - name: floatingIcons
+        label: Floating skill icons
+        widget: boolean
+        required: false
+        default: false
+        hint: Shown only while there is no snow (turned off, or its date has passed). The two never run together.

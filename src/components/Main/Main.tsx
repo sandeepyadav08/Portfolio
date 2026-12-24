@@ -16,10 +16,10 @@ import mysqlIcon from "../../assets/mysql-icon.svg";
 import gitIcon from "../../assets/git-icon.svg";
 import githubIcon from "../../assets/github.svg";
 
-export function Main() {
+export function Main({ floatingIcons }: { floatingIcons: boolean }) {
   return (
     <Container>
-      <Particles
+      {floatingIcons && <Particles
         id="tsparticles"
         options={{
           "fullScreen": {
@@ -239,7 +239,7 @@ export function Main() {
             "size": "cover"
           }
         }}
-      />
+      />}
       <Hero></Hero>
       <About></About>
       <Experience></Experience>

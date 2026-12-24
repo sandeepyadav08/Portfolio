@@ -8,16 +8,16 @@ import instagramIcon from '../../assets/instagram.svg'
 export function Footer() {
   return (
     <Container className="footer">
-      <a href="https://sandeepyadav.vercel.app/" className="logo">
+      <a href="https://sandeepyadav.vercel.app/" className="logo" data-snow-clear>
         <span>sandeepyadav</span>
         <span>.vercel.app</span>
       </a>
       <div>
-        <p>
+        <p data-snow-clear>
           © {new Date().getFullYear()} Sandeep Yadav. All rights reserved.
         </p>
       </div>
-      <div className="social-media">
+      <div className="social-media" data-snow-clear>
         <a
           href="https://www.linkedin.com/in/sandeepyadav15"
           target="_blank"
