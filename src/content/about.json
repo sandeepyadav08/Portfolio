@@ -1,0 +1,62 @@
+{
+  "paragraphs": [
+    "Hi there! I'm Sandeep Yadav, a Full-stack & Mobile App Developer skilled in building scalable, user-centric applications using React, React Native, Node.js, and MySQL. Experienced in agile development environments with a strong focus on clean code, performance, and usability.",
+    "Passionate about continuous learning and exploring AI and Machine Learning to leverage modern technologies and deliver high-quality digital solutions.",
+    "Let’s work together to build innovative solutions that people love to use!"
+  ],
+  "photo": "/Images/sandeep.webp",
+  "skills": [
+    {
+      "name": "JavaScript",
+      "icon": "/Images/skills/js.svg"
+    },
+    {
+      "name": "TypeScript",
+      "icon": "/Images/skills/typescript.svg"
+    },
+    {
+      "name": "React",
+      "icon": "/Images/skills/react.svg"
+    },
+    {
+      "name": "React Native",
+      "icon": "/Images/skills/react-native.svg"
+    },
+    {
+      "name": "Node.js",
+      "icon": "/Images/skills/node.svg"
+    },
+    {
+      "name": "MySQL",
+      "icon": "/Images/skills/mysql.svg"
+    },
+    {
+      "name": "Python",
+      "icon": "/Images/skills/python.svg"
+    },
+    {
+      "name": "Git",
+      "icon": "/Images/skills/git.svg"
+    },
+    {
+      "name": "GitHub",
+      "icon": "/Images/skills/github.svg"
+    },
+    {
+      "name": "Postman",
+      "icon": "/Images/skills/postman.svg"
+    },
+    {
+      "name": "Next.js",
+      "icon": "/Images/skills/nextjs.svg"
+    },
+    {
+      "name": "Laravel",
+      "icon": "/Images/skills/laravel.svg"
+    },
+    {
+      "name": "Flask",
+      "icon": "/Images/skills/flask.svg"
+    }
+  ]
+}

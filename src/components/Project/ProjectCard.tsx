@@ -3,7 +3,14 @@ import externalLink from "../../assets/external-link.svg";
 import ScrollAnimation from "react-animate-on-scroll";
 import { ProjectData } from "./projects";
 
-export function ProjectCard({ title, description, tech, github, link, linkLabel = "Visit site" }: ProjectData) {
+// Odd pieces of the split are the text that was between ** and **.
+function withBold(text: string) {
+  return text
+    .split(/\*\*(.+?)\*\*/)
+    .map((piece, index) => (index % 2 ? <strong key={index}>{piece}</strong> : piece));
+}
+
+export function ProjectCard({ title, description, tech, github, link, linkLabel }: ProjectData) {
   return (
     <ScrollAnimation animateIn="flipInX">
       <div className="project">
@@ -21,7 +28,7 @@ export function ProjectCard({ title, description, tech, github, link, linkLabel 
               )}
               {link && (
                 <a href={link} target="_blank" rel="noreferrer">
-                  <img src={externalLink} alt={linkLabel} />
+                  <img src={externalLink} alt={linkLabel || "Visit site"} />
                 </a>
               )}
             </div>
@@ -29,7 +36,7 @@ export function ProjectCard({ title, description, tech, github, link, linkLabel 
         </header>
         <div className="body">
           <h3>{title}</h3>
-          <p>{description}</p>
+          <p>{withBold(description)}</p>
         </div>
         <footer>
           <ul className="tech-list">

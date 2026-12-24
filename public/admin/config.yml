@@ -1,0 +1,135 @@
+# yaml-language-server: $schema=https://unpkg.com/@sveltia/cms/schema/sveltia-cms.json
+# Admin panel settings. Each entry below is one form, saved to a file in src/content.
+
+backend:
+  name: github
+  repo: sandeepyadav08/Portfolio
+  branch: main
+  auth_methods: [token]
+
+site_url: https://sandeepyadav.vercel.app
+
+media_folder: /public/Images
+public_folder: /Images
+
+# Uploaded photos are shrunk and converted to WebP so the site stays fast
+media_libraries:
+  default:
+    config:
+      max_file_size: 5000000
+      transformations:
+        raster_image:
+          format: webp
+          quality: 80
+          width: 800
+          height: 800
+
+output:
+  omit_empty_optional_fields: true
+
+singletons:
+  - name: projects
+    label: Projects
+    icon: folder
+    file: src/content/projects.json
+    fields:
+      - name: projects
+        label: Projects
+        label_singular: Project
+        widget: list
+        hint: Drag to change the order. The site shows them in this order.
+        collapsed: true
+        summary: "{{title}}"
+        fields:
+          - { name: title, label: Title }
+          - name: description
+            label: Description
+            widget: text
+            hint: Put text between two asterisks on each side to make it bold.
+          - name: tech
+            label: Technologies
+            widget: list
+            field: { name: item, label: Technology }
+          - name: github
+            label: GitHub link
+            required: false
+            hint: Leave empty to hide the GitHub icon.
+            pattern: ["^https?://", "Must start with https://"]
+          - name: link
+            label: Live link
+            required: false
+            hint: Leave empty to hide the link icon.
+            pattern: ["^https?://", "Must start with https://"]
+          - name: linkLabel
+            label: Live link description
+            required: false
+            hint: Read aloud by screen readers. "Visit site" is used if empty.
+
+  - name: experience
+    label: Experience
+    icon: work
+    file: src/content/experience.json
+    fields:
+      - name: jobs
+        label: Jobs
+        label_singular: Job
+        widget: list
+        hint: Newest job first.
+        collapsed: true
+        add_to_top: true
+        summary: "{{role}}, {{company}}"
+        fields:
+          - { name: role, label: Role }
+          - { name: company, label: Company }
+          - { name: location, label: Location }
+          - { name: period, label: Period, hint: "Example: Apr 2025 – Present" }
+          - name: highlights
+            label: Highlights
+            widget: list
+            field: { name: item, label: Highlight, widget: text }
+
+  - name: about
+    label: About and skills
+    icon: person
+    file: src/content/about.json
+    fields:
+      - name: paragraphs
+        label: About me paragraphs
+        widget: list
+        field: { name: item, label: Paragraph, widget: text }
+      - name: photo
+        label: Photo
+        widget: image
+        choose_url: false
+      - name: skills
+        label: Skills
+        label_singular: Skill
+        widget: list
+        collapsed: true
+        summary: "{{name}}"
+        fields:
+          - { name: name, label: Name }
+          - name: icon
+            label: Icon
+            widget: image
+            choose_url: false
+            hint: A square SVG icon looks best.
+            media_folder: /public/Images/skills
+            public_folder: /Images/skills
+
+  - name: home
+    label: Home and resume
+    icon: home
+    file: src/content/home.json
+    fields:
+      - { name: name, label: Name }
+      - { name: title, label: Title }
+      - { name: intro, label: One-line intro }
+      - name: resume
+        label: Resume (PDF)
+        widget: file
+        accept: .pdf
+        choose_url: false
+        hint: Upload with the same file name to replace the old resume.
+        media_folder: /public
+        public_folder: /

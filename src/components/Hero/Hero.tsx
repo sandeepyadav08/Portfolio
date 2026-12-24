@@ -8,6 +8,8 @@ import githubIcon from '../../assets/github.svg'
 import whatsapp from '../../assets/whatsapp.svg'
 import Hello from '../../assets/hello.webp'
 import telegram from '../../assets/telegram.svg'
+import home from '../../content/home.json'
+
 export function Hero() {
   return (
     <Container id="home">
@@ -16,11 +18,11 @@ export function Hero() {
           <p>Hello <img src={Hello} alt="Hello" width="20px"/>, I'm</p>
         </ScrollAnimation>
         <ScrollAnimation animateIn="fadeInUp" delay={0.2 * 1000}>
-          <h1>Sandeep Yadav</h1>
+          <h1>{home.name}</h1>
         </ScrollAnimation>
         <ScrollAnimation animateIn="fadeInUp" delay={0.4 * 1000}>
-          <h3>Full Stack & Mobile App Developer</h3>
-          <p className="intro">I build web and mobile apps with React, React Native and Node.js.</p>
+          <h3>{home.title}</h3>
+          <p className="intro">{home.intro}</p>
         </ScrollAnimation>
         <ScrollAnimation animateIn="fadeInUp" delay={0.8 * 1000}>
           <BrowserRouter>

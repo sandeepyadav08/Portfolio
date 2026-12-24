@@ -2,6 +2,7 @@ import { Container } from './styles'
 import { BrowserRouter as Router } from 'react-router-dom'
 import { NavHashLink, HashLink } from 'react-router-hash-link'
 import { useEffect, useState } from 'react'
+import home from '../../content/home.json'
 
 function getSavedTheme() {
   try {
@@ -60,7 +61,7 @@ export function Header() {
           <NavHashLink smooth to="#contact" onClick={closeMenu}>
             Contact
           </NavHashLink>
-           <a href="/Sandeep_Yadav_Resume.pdf" download="Sandeep_Yadav_Resume.pdf" className="button">
+           <a href={home.resume} download="Sandeep_Yadav_Resume.pdf" className="button">
             Resume
           </a>
         </nav>

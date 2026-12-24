@@ -1,16 +1,13 @@
 """Rebuild the link-share preview image (public/Images/og-image.jpg).
 
-Run after replacing your photo in src/assets/sandeep.webp:
+Run after changing your photo in the admin (/admin):
 
     npm run og-image
-
-It also copies the photo to public/Images/sandeep.webp, which Google's
-structured data in public/index.html points to.
 
 Needs Python 3 with Pillow (pip3 install Pillow).
 """
 
-import shutil
+import json
 import sys
 from pathlib import Path
 
@@ -25,8 +22,8 @@ TITLE_LINES = ["Full Stack & Mobile", "App Developer"]
 SKILLS = "React · React Native · Node.js"
 
 ROOT = Path(__file__).resolve().parent.parent
-PHOTO = ROOT / "src/assets/sandeep.webp"
-PHOTO_COPY = ROOT / "public/Images/sandeep.webp"
+ABOUT = json.loads((ROOT / "src/content/about.json").read_text(encoding="utf-8"))
+PHOTO = ROOT / "public" / ABOUT["photo"].lstrip("/")
 OUTPUT = ROOT / "public/Images/og-image.jpg"
 
 WIDTH, HEIGHT = 1200, 630
@@ -60,8 +57,6 @@ def main():
     if not PHOTO.exists():
         sys.exit(f"Photo not found: {PHOTO}")
 
-    shutil.copyfile(PHOTO, PHOTO_COPY)
-
     name_font, title_font, skills_font = load_fonts()
     image = Image.new("RGB", (WIDTH, HEIGHT), BACKGROUND)
     draw = ImageDraw.Draw(image)
@@ -89,7 +84,7 @@ def main():
     draw.text((TEXT_X, y + 24), SKILLS, font=skills_font, fill=GREY)
 
     image.save(OUTPUT, quality=88, optimize=True)
-    print(f"Saved {OUTPUT.relative_to(ROOT)} and updated {PHOTO_COPY.relative_to(ROOT)}")
+    print(f"Saved {OUTPUT.relative_to(ROOT)}")
 
 
 if __name__ == "__main__":

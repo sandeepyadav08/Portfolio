@@ -1,5 +1,6 @@
 import { Container } from "./styles";
 import ScrollAnimation from "react-animate-on-scroll";
+import content from "../../content/experience.json";
 
 interface Job {
   role: string;
@@ -9,21 +10,8 @@ interface Job {
   highlights: string[];
 }
 
-// Newest job first. To add a job, add an entry here.
-const jobs: Job[] = [
-  {
-    role: "Full-Stack Developer",
-    company: "D'arteweb",
-    location: "Udaipur, Rajasthan, India",
-    period: "Apr 2025 – Present",
-    highlights: [
-      "Build REST and GraphQL APIs with Node.js, Express.js and MySQL for web and mobile apps.",
-      "Deliver iOS and Android apps from a single shared codebase, along with responsive React and TypeScript interfaces.",
-      "Improved application performance by 25% by optimizing database queries and API responses.",
-      "Reduced production bugs by 30% through systematic testing, debugging and code reviews.",
-    ],
-  },
-];
+// Edited from /admin. Newest job first.
+const jobs: Job[] = content.jobs;
 
 export function Experience() {
   return (
